@@ -1,0 +1,20 @@
+{
+  "name": "typescript-debugging-setup",
+  "version": "1.0.0",
+  "description": "TypeScript project with proper debugging configuration",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "start": "node dist/index.js",
+    "debug": "node --inspect-brk dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^18.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
